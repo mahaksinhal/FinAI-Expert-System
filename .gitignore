@@ -1,0 +1,41 @@
+# Python virtual environments and caches
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases and locks
+backend/*.db
+backend/*.db-journal
+backend/*.db-shm
+backend/*.db-wal
+*.db
+*.sqlite
+
+# Node dependencies and builds
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.eslintcache
+.vite
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE config files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
